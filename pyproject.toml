@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autoreply"
+version = "0.1.0"
+description = "Run a terminal app and answer its prompts automatically."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = [
+    "pexpect>=4.9",
+    "pyte>=0.8.2",
+]
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: POSIX",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+autoreply = "autoreply.main:main"
+
+[tool.setuptools]
+py-modules = ["autoreply"]
